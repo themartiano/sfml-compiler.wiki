@@ -17,4 +17,8 @@
 
 ##### SFML:
 1. Unzip the downloaded file.
-2. 
+2. Enter result folder.
+3. Enter ***SFML-2.5.1*** (SFML-*version*) folder.
+4. Select all, than copy.
+5. Go to ***C:/*** and create a folder called ***SFML***.
+6. Enter ***SFML*** folder and ***paste***.
