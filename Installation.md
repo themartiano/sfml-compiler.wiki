@@ -13,7 +13,15 @@
 6. After that, go to ***Installation*** and click ***Apply Changes***.
 7. Click ***Apply***.
 8. After the download finishs, click ***Close***.
-9. You can now close this window. MinGW is ready for sfml-compiler!
+9. You can now close this window.
+10. Open **Windows Explorer**, right click on ***This Computer*** and than ***Properties***.
+11. At the top-left side, click ***Advanced System Settings***.
+12. Click the ***Advanced*** tab.
+13. Click ***Environment Variables***.
+14. In **System variables** click on ***Path*** and than ***Edit***.
+15. Click on ***New*** and paste **advanced system settings**
+16. While there are windows, click ***Ok***.
+17. MinGW is ready for sfml-compiler!
 
 #### SFML:
 1. Unzip the downloaded file.
