@@ -22,3 +22,8 @@
 4. Select all, than copy.
 5. Go to ***C:/*** and create a folder called ***SFML***.
 6. Enter ***SFML*** folder and ***paste***.
+
+#### Package (sfml-compiler):
+There are two ways of installing a package into Atom:
+1. Open [Atom.io](https://atom.io/packages/sfml-compiler) and click on ***Install***
+2. Open a CMD windows (any place) and run `apm install sfml-compiler`
