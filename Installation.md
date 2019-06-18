@@ -1,10 +1,10 @@
-#### After downloading the [requirements](https://github.com/brhaka/sfml-compiler/wiki/Requirements), follow this steps:
+### After downloading the [requirements](https://github.com/brhaka/sfml-compiler/wiki/Requirements), follow this steps:
 
-##### Atom:
+#### Atom:
 1. Open the installer (**AtomSetup-x64.exe** probably).
 2. Atom will automatically start, so just wait and than have fun!
 
-##### MinGW:
+#### MinGW:
 1. Open the installer (**mingw-get-setup.exe** probably).
 2. Click ***Install***.
 3. Click ***Continue***.
@@ -15,7 +15,7 @@
 8. After the download finishs, click ***Close***.
 9. You can now close this window. MinGW is ready for sfml-compiler!
 
-##### SFML:
+#### SFML:
 1. Unzip the downloaded file.
 2. Enter result folder.
 3. Enter ***SFML-2.5.1*** (SFML-*version*) folder.
