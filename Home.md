@@ -2,6 +2,6 @@
 
 <br/>
 
-Need help with installation?
+Any questions?
 
-Read that pages and compile [SFML](https://www.sfml-dev.org/) on your favorite text editor, [Atom](https://atom.io/)!
+Read our wiki and you'll be able to compile [SFML](https://www.sfml-dev.org/) on your favorite text editor, [Atom](https://atom.io/)!
