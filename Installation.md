@@ -1,4 +1,4 @@
-### After downloading the [requirements](https://github.com/brhaka/sfml-compiler/wiki/Requirements), follow this steps:
+### After downloading the [prerequisites](https://github.com/brhaka/sfml-compiler/wiki/Prerequisites), follow this steps:
 
 #### Atom:
 1. Open the installer (**AtomSetup-x64.exe** probably).
