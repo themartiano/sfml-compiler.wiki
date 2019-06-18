@@ -21,7 +21,7 @@
 14. In **System variables** click on ***Path*** and than ***Edit***.
 15. Click on ***New*** and paste **advanced system settings**
 16. While there are windows, click ***Ok***.
-17. MinGW is ready for sfml-compiler!
+17. MinGW is ready for sfml-compiler! You can check by running `g++ --version` on any CMD window.
 
 #### SFML:
 1. Unzip the downloaded file.
