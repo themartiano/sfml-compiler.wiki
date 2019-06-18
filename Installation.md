@@ -28,4 +28,4 @@ There are two ways of installing a package into Atom:
 1. Open [Atom.io](https://atom.io/packages/sfml-compiler) and click on ***Install***
 2. Open a CMD windows (any place) and run `apm install sfml-compiler`
 
-### Now you can proceed to the [Setuping sfml-compiler](https://github.com/brhaka/sfml-compiler/wiki/) page.
+### Now you can proceed to the [Configure sfml compiler inside Atom](https://github.com/brhaka/sfml-compiler/wiki/Configure-sfml-compiler-inside-Atom) page.
