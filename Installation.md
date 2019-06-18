@@ -13,7 +13,8 @@
 6. After that, go to ***Installation*** and click ***Apply Changes***.
 7. Click ***Apply***.
 8. After the download finishs, click ***Close***.
-9. You can close this windows. MinGW is ready for sfml-compiler!
+9. You can now close this window. MinGW is ready for sfml-compiler!
 
 ##### SFML:
-1. 
+1. Unzip the downloaded file.
+2. 
