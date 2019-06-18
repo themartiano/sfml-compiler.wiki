@@ -7,5 +7,7 @@ Any questions?
 Read our wiki and you'll be able to compile [SFML](https://www.sfml-dev.org/) on your favorite text editor, [Atom](https://atom.io/)!
 
 [Requirements](https://github.com/brhaka/sfml-compiler/wiki/Requirements)
+
 [Installation](https://github.com/brhaka/sfml-compiler/wiki/Installation)
+
 [Configure sfml compiler inside Atom](https://github.com/brhaka/sfml-compiler/wiki/Configure-sfml-compiler-inside-Atom)
