@@ -1,4 +1,4 @@
-#### Here are listed the requirements you need to download before installing sfml-compiler
+#### Here are listed the requirements you need to download before installing sfml-compiler:
 
 * [SFML](https://www.sfml-dev.org/download/sfml/2.5.1/)
 * [MinGW](https://osdn.net/projects/mingw/releases/)
