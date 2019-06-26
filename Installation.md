@@ -5,7 +5,7 @@
 2. Atom will automatically start, so just wait and than have fun!
 
 #### MinGW:
-1. Unzip the downloaded file ***(MinGW.rar)***.
+1. Unzip the downloaded file ***(MinGW.rar)***, you can safely use ***Extract Here***.
 2. Copy result folder.
 3. Go to ***C:/*** and paste it.
 4. Open **Windows Explorer**, right click on ***This Computer*** and than ***Properties***.
@@ -18,7 +18,7 @@
 11. MinGW is ready for sfml-compiler! You can check by running `g++ --version` on any CMD window.
 
 #### SFML:
-1. Unzip the downloaded file ***(SFML.rar)***.
+1. Unzip the downloaded file ***(SFML.rar)***, you can safely use ***Extract Here***.
 2. Copy result folder.
 5. Go to ***C:/*** and paste it.
 
