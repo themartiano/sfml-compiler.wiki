@@ -13,7 +13,7 @@
 6. Click the ***Advanced*** tab.
 7. Click ***Environment Variables***.
 8. In **System variables** click on ***Path*** and than ***Edit***.
-9. Click on ***New*** and paste ***C:\MinGW\mingw32\bin\\***
+9. Click on ***New*** and paste **C:\MinGW\mingw32\bin\\**
 10. While there are open windows, click ***Ok***.
 11. MinGW is ready for sfml-compiler! You can check by running `g++ --version` on any CMD window.
 
