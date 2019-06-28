@@ -7,7 +7,7 @@
 #### MinGW:
 1. Unzip the downloaded file **(MinGW.rar)**, you can safely use ***Extract Here***.
 2. Copy result folder.
-3. Go to ***C:/*** and paste it.
+3. Go to **C:/** and paste it.
 4. Open **Windows Explorer**, right click on ***This Computer*** and than ***Properties***.
 5. At the top-left side, click ***Advanced System Settings***.
 6. Click the ***Advanced*** tab.
